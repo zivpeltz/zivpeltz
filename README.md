@@ -2,9 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Hi,%20I'm%20Ziv%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
 
-<a href="https://github.com/zivpeltz">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=4FC3F7&center=true&vCenter=true&width=520&lines=Computer+Science+student+🇮🇱;Emulators%2C+apps+%26+ML+side+projects;Self-taught+guitarist+🎸" alt="Typing SVG" />
-</a>
+<b>Computer Science student 🇮🇱 · Emulators, apps &amp; ML side projects · Self-taught guitarist 🎸</b>
 
 </div>
 
@@ -36,7 +34,7 @@
 ### 📊 GitHub stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=zivpeltz&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=zivpeltz&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&hide_rank=true" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zivpeltz&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
 </div>
 
